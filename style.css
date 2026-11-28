@@ -1,0 +1,207 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f6;
+    padding: 25px;
+    margin: 0;
+}
+
+/* MAIN CONTAINER */
+.container {
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(255, 105, 150, 0.15);
+    border: 2px solid #ffd6e5;
+}
+
+/* MAIN TITLE */
+h1 {
+    color: #ff4f87;
+    font-size: 45px;
+    border-bottom: 2px solid #ffc4d8;
+    padding-bottom: 15px;
+}
+
+/* CONTENT */
+.content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-top: 25px;
+}
+
+/* PROFILE */
+.profile {
+    width: 35%;
+    text-align: center;
+}
+
+.profile img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 6px solid #ffc4d8;
+    object-fit: cover;
+    box-shadow: 0 5px 15px #ffd6e5;
+}
+
+.profile h2 {
+    color: #d63384;
+    font-size: 27px;
+    margin-top: 20px;
+}
+
+.profile p {
+    color: #a65b83;
+    font-size: 16px;
+}
+
+/* ABOUT ME */
+.about {
+    width: 65%;
+}
+
+.about h2 {
+    color: #d63384;
+    font-size: 27px;
+}
+
+.about p {
+    font-size: 19px;
+    padding: 15px 10px;
+    border-bottom: 1px solid #ffc4d8;
+    color: #68465a;
+}
+
+.about b {
+    color: #e84380;
+}
+
+/* FAVORITE QUOTE */
+.quote {
+    background-color: #fff0f6;
+    border-left: 6px solid #ff6fa1;
+    padding: 22px;
+    border-radius: 12px;
+    font-size: 21px;
+    color: #a83268;
+    margin-top: 25px;
+}
+
+/* HOVER EFFECT */
+.profile img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* MOBILE SCREEN */
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .content {
+        display: block;
+    }
+
+    .profile, .about {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .profile img {
+        width: 170px;
+        height: 170px;
+    }
+}
+
+
+/* PAGE BACKGROUND */
+
+body {
+    background: #f2eff8;
+    font-family: 'Trebuchet MS', sans-serif;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+/* NAVIGATION LAYOUT */
+
+nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: 60px auto;
+}
+
+/* LINK CARDS */
+
+nav a {
+    display: block;
+    background: #ffffff;
+    color: #65518b;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    padding: 35px;
+    border-radius: 5px;
+    border: 1px solid #ded6eb;
+    border-bottom: 5px solid #b7a4d5;
+    box-shadow: 0 8px 20px rgba(91, 65, 130, 0.07);
+    transition: 0.3s ease;
+}
+
+/* DESCRIPTIONS */
+
+nav a::after {
+    display: block;
+    color: #888096;
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+nav a:nth-child(1)::after {
+    content: "Go back to the main page and explore my portfolio.";
+}
+
+nav a:nth-child(2)::after {
+    content: "Discover my Seatwork 1 activities and outputs.";
+}
+
+nav a:nth-child(3)::after {
+    content: "Explore my interactive periodic table activity.";
+}
+
+nav a:nth-child(4)::after {
+    content: "View my school club members project.";
+}
+
+/* HOVER EFFECT */
+
+nav a:hover {
+    background: #e9e1f4;
+    border-bottom-color: #8064aa;
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(91, 65, 130, 0.13);
+    color: #49356e;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    nav {
+        grid-template-columns: 1fr;
+    }
+}

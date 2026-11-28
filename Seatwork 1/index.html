@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Seatwork 1</title>
+</head>
+<body>
+<header>
+        <p class="eyebrow">EXPLORE • DISCOVER • LEARN</p>
+
+        <h1>
+            The <span>Nickname</span> Atlas
+        </h1>
+
+        <p class="description">
+            Discover the unique identities and nicknames
+            of Southeast Asian countries.
+        </p>
+
+        <div class="header-label">
+            SOUTHEAST ASIA / 11 NATIONS
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="lookup">
+
+            <p class="small-title">✦ COUNTRY EXPLORER</p>
+
+            <h2>Where would you like to go?</h2>
+
+            <p class="instruction">
+                Choose a country and discover its famous nickname.
+            </p>
+
+            <label for="select_country">SELECT A COUNTRY</label>
+
+            <input
+                type="text"
+                id="select_country"
+                list="countries"
+                placeholder="Type a country name..."
+                autocomplete="off"
+            >
+
+            <datalist id="countries">
+                <option value="Brunei">
+                <option value="Cambodia">
+                <option value="Indonesia">
+                <option value="Laos">
+                <option value="Malaysia">
+                <option value="Myanmar">
+                <option value="Philippines">
+                <option value="Singapore">
+                <option value="Thailand">
+                <option value="Timor-Leste">
+                <option value="Vietnam">
+            </datalist>
+
+            <button id="reveal_button" py-click="reveal_nickname">
+                DISCOVER NICKNAME →
+            </button>
+
+            <div class="result">
+
+                <p class="result-label">YOUR DISCOVERY</p>
+
+                <div id="display1">
+                    Your country's nickname will appear here.
+                </div>
+
+            </div>
+
+            <p class="bottom-note">
+                ELEVEN COUNTRIES. ELEVEN UNIQUE IDENTITIES.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <h3>THE NICKNAME ATLAS</h3>
+
+        <p>
+            A LITTLE JOURNEY THROUGH SOUTHEAST ASIA
+        </p>
+
+        <p class="copyright">
+            © 2026 • EDUCATIONAL PROJECT
+        </p>
+    </footer>
+    <py-script src="main.py"></py-script>
+</body>
+</html>
